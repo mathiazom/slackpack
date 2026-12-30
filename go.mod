@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/abema/go-mp4 v1.8.0
 	github.com/gen2brain/heic v0.7.2
-	github.com/jackc/pgx/v5 v5.13.0
+	github.com/jackc/pgx/v5 v5.14.1
 	golang.org/x/image v0.49.0
 	golang.org/x/time v0.16.0
 )
